@@ -109,7 +109,7 @@ struct RedVelvetCupcakeView: View {
                             .cornerRadius(10)
                     }
 
-                    Button(action: { cartManager.addToCart(name: "Chocolate Cupcake", price: 120)}) {
+                    Button(action: { cartManager.addToCart(name: "Red Velvet Cupcake", price: 120)}) {
                         Text("ADD TO CART")
                             .font(.headline)
                             .frame(maxWidth: .infinity)

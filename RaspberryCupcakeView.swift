@@ -126,7 +126,7 @@ struct RaspberryCupcakeView: View {
                     }
 
                     Button(action: {
-                        cartManager.addToCart(name: "Chocolate Cupcake", price: 90)
+                        cartManager.addToCart(name: "Raspberry Cupcake", price: 90)
                     }) {
                         Text("ADD TO CART")
                             .font(.headline)
